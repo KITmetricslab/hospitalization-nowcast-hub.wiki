@@ -20,4 +20,3 @@ Currently, the following is checked:
 * The target_end_dates should be correct as given by forecast_date and the horizon of the target.
 * Column `value` should not contain missing values or non-numeric values.
 * If quantiles are provided all 7 should be present. Only the point prediction is also accepted.
-*
