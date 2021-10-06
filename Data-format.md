@@ -26,16 +26,26 @@ The date corresponding to the end time of the target, in `YYYY-MM-DD` format. E.
 
 A unique id for the location. We use ISO-3166-2 codes for the Bundesländer and `DE` for the German national level. For more information see [here](https://de.wikipedia.org/wiki/ISO_3166-2:DE)
 
+### `age_group`
+
+One of the following to indicate the age group:  
+`00+ (all age groups), 00-04, 05-14, 15-34, 35-59, 60-79, 80+`.
+
+
 ### `type`
 
 Either `"mean"` or `"quantile"`.
 
 ### `quantile`
 
-A value in [0.025, 0.1, 0.25, 0.5, 0.75, 0.9, 0.975], stating which quantile is displayed in this row. If `type=="mean"` then `NA`. We encourage all groups to make available all 7 quantiles.
+A value in `[0.025, 0.1, 0.25, 0.5, 0.75, 0.9, 0.975]`, stating which quantile is displayed in this row. If `type=="mean"` then `NA`. We encourage all groups to make available all 7 quantiles.
 
 ### `value`
 
 A numeric value representing the value of the quantile or mean prediction.
 
 For example, if `quantile` is 0.3 and `value` is 10, then this row is saying that the 30% quantile of the predictive distribution is 10. If `type` is `"mean"` and `value` is 15, then this row is saying that the point estimate from this model is 15. 
+
+### `pathogen`
+
+The considered pathogen. For now only "COVID-19" is accepted.
