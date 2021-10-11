@@ -1,1 +1,1 @@
-Welcome to the hospitalization-nowcast-hub wiki!
+This wiki provides technical background information on the Hospitalization Nowcast Hub. It is mainly meant for teams wishing to contribute to the platform. We suggest that you start with the [Submission](https://github.com/KITmetricslab/hospitalization-nowcast-hub/wiki/Submission) page and work your way forward from there.
