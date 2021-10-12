@@ -16,4 +16,5 @@ The submission rhythm and temporal resolution of targets is not determined yet, 
 ## Option 2: submissions on any day of the week, daily targets
 
 - submissions can be made on any day of the week, but participants are strongly encouraged to make a submission on Thursday.
-- targets are seven-day hospitalization incidences for the last 21 days including the date of forecast and the next 14 days (the `targets` variable takes values `"0 day ahead inc"` etc). It is not compulsory to address all proposed targets. For instance
+- targets are seven-day hospitalization incidences for the last 21 days including the date of forecast and the next 14 days (the `targets` variable takes values `"0 day ahead inc"` etc). It is not compulsory to address all proposed targets. For instance, teams may choose not to provide nowcasts for the last three days.
+- ensemble nowcasts will be generated for the overlap in targets of the available models, which should at least be -21 to -3 day ahead forecasts.
