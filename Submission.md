@@ -11,4 +11,4 @@ Submission follows broadly the same principles as in the [European COVID-19 Fore
 
 - Forecasts themselves are submitted as csv files in a standardized format. This differs slightly from the one used in the different Forecast Hubs and is detailed [here](https://github.com/KITmetricslab/hospitalization-nowcast-hub/wiki/Data-format).
 
-- We also consider allowing submission of a self-contained R or Python script to be run automatically each day in our repository. However, this will need further discussion.
+- We also consider allowing submission of a self-contained R or Python script to be run automatically each day in our repository. However, this will need further discussion and will likely not be available straight away.
