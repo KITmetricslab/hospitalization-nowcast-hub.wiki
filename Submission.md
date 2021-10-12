@@ -1,4 +1,4 @@
-Submission follows broadly the same principles as in the [European COVID-19 Forecast Hub}(https://github.com/epiforecasts/covid19-forecast-hub-europe) (and the earlier [German and Polish](https://github.com/KITmetricslab/covid19-forecast-hub-de) version). Where appropriate we link to the relevant materials, instances where the systems differ are explained in different articles of this wiki.
+Submission follows broadly the same principles as in the [European COVID-19 Forecast Hub](https://github.com/epiforecasts/covid19-forecast-hub-europe) (and the earlier [German and Polish](https://github.com/KITmetricslab/covid19-forecast-hub-de) version). Where appropriate we link to the relevant materials, instances where the systems differ are explained in different articles of this wiki.
 
 - We will decide in the next few days whether we opt for a daily or a weekly submission system, see [here](https://github.com/KITmetricslab/hospitalization-nowcast-hub/wiki/Submission) for the options being discussed.
 
