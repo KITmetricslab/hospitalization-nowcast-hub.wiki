@@ -14,13 +14,13 @@ The date on which the submitted forecast data was made available in `YYYY-MM-DD`
 
 Values in the `target` column must be a character (string) in the following format:
 
-- `"N wk ahead inc hosp"`  where N is a number between -2 and 1
+- `"N day ahead inc hosp"`  where N is a number between -28 and 14
 
 
 
 ### `target_end_date`:
 
-The date corresponding to the end time of the target, in `YYYY-MM-DD` format. E.g. if the target is `"-2 wk ahead inc hosp"` and this forecast is submitted on Monday `2021-10-11`, then this field should correspond to the Sunday `2021-09-26`. The target `"0 wk ahead inc hosp"` corresponds to the Sunday right before the forecast date, here this would be `2021-10-10`.
+The date corresponding to the end time of the target, in `YYYY-MM-DD` format. E.g. if the target is `"-2 day ahead inc hosp"` and this forecast is submitted on Monday `2021-10-11`, then this field should correspond to the Saturday `2021-10-09`.
 
 ### `location`
 
@@ -29,7 +29,7 @@ A unique id for the location. We use ISO-3166-2 codes for the Bundesländer and 
 ### `age_group`
 
 One of the following to indicate the age group:  
-`00+ (all age groups), 00-04, 05-14, 15-34, 35-59, 60-79, 80+`.
+`"00+"` (all age groups), `"00-04"`, `"05-14"`, `"15-34"`, `"35-59"`, `"60-79"`, `"80+"`.
 
 
 ### `type`
@@ -44,7 +44,7 @@ A value in `[0.025, 0.1, 0.25, 0.5, 0.75, 0.9, 0.975]`, stating which quantile i
 
 A numeric value representing the value of the quantile or mean prediction.
 
-For example, if `quantile` is 0.3 and `value` is 10, then this row is saying that the 30% quantile of the predictive distribution is 10. If `type` is `"mean"` and `value` is 15, then this row is saying that the point estimate from this model is 15. 
+For example, if `quantile` is 0.3 and `value` is 10, then this row is saying that the 30% quantile of the predictive distribution is 10. If `type` is `"mean"` and `value` is 15, then this row is saying that the predictive mean from this model is 15. 
 
 ### `pathogen`
 
