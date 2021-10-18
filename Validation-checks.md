@@ -1,3 +1,5 @@
+**This page is currently being updated.**
+
 Validation checks are automatically run on files submitted via pull requests.
 
 Currently, the following is checked:
