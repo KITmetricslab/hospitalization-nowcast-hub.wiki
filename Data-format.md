@@ -8,7 +8,7 @@ You can find a template [here](https://github.com/KITmetricslab/hospitalization-
 
 ### `forecast_date`
 
-The date on which the submitted forecast data was made available in `YYYY-MM-DD` format. This `forecast_date` should correspond and be redundant with the date in the filename. _**TBD**: We will enforce that the forecast_date for a file must be either the date on which the file was submitted to the repository or the previous day. Exceptions will be made for legitimate extenuating circumstances._
+The date on which the submitted forecast data was made available in `YYYY-MM-DD` format. This `forecast_date` should correspond and be redundant with the date in the filename. Our submission system will only accept nowcasts marked with the current date as the `forecast_date`.
 
 ### `target`
 
