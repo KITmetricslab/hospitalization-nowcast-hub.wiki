@@ -1,6 +1,6 @@
 This wiki provides technical background information on the Hospitalization Nowcast Hub. It is mainly meant for teams wishing to contribute to the platform. We suggest that you start with the [Submission](https://github.com/KITmetricslab/hospitalization-nowcast-hub/wiki/Submission) page and work your way forward from there.
 
-# Background
+## Background
 
 
 **Seven-day hospitalization incidences** have replaced case incidence rates as the central indicator for the steering of the pandemic in Germany (see [here](https://www1.wdr.de/nachrichten/themen/coronavirus/inzidenz-ende-infektionschutzgesetz-100.html) for a media article from September 2021). Robert Koch Institute is publishing seven-day hospitalization incidences on a daily basis via its [reports](https://www.rki.de/DE/Content/InfAZ/N/Neuartiges_Coronavirus/Situationsberichte/Gesamt.html), [dashboards](https://www.rki.de/DE/Content/InfAZ/N/Neuartiges_Coronavirus/Situationsberichte/COVID-19-Trends/COVID-19-Trends.html?__blob=publicationFile#/home) and a [GitHub repository](https://github.com/robert-koch-institut).  We make a processed version of these data available in our repository, see [Truth data](https://github.com/KITmetricslab/hospitalization-nowcast-hub/wiki/Truth-data).
