@@ -1,4 +1,4 @@
-As ground truth we use data made available by RKI in an [online archive on GitHub](https://github.com/robert-koch-institut/COVID-19-Hospitalisierungen_in_Deutschland/tree/master/Archiv). These contain snapshots of the time series of seven-day hospitalization incidences since April 2021. We use the provided 7-day-sum (7T_Hospitalisierung_Faelle) stratified by by location and age group.
+As ground truth we use data made available by RKI in an [online archive on GitHub](https://github.com/robert-koch-institut/COVID-19-Hospitalisierungen_in_Deutschland/tree/master/Archiv). These contain snapshots of the time series of seven-day hospitalization incidences since April 2021. We use the provided 7-day-sum (7T_Hospitalisierung_Faelle) stratified by location and age group.
 
 After reformatting, these rolling sums are stored in the folder [`rolling-sum`](https://github.com/KITmetricslab/hospitalization-nowcast-hub/tree/main/data-truth/COVID-19/rolling-sum).
 
