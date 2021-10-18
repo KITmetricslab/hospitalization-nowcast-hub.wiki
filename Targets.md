@@ -1,4 +1,4 @@
-All forecast targets are based on the seven-day hospitalization incidence time series provided by RKI, see [Truth data](https://github.com/KITmetricslab/hospitalization-nowcast-hub/wiki/Truth-data).
+All targets are based on the seven-day hospitalization incidence time series provided by RKI, see [Truth data](https://github.com/KITmetricslab/hospitalization-nowcast-hub/wiki/Truth-data).
 
 As detailed in [Background](https://github.com/KITmetricslab/hospitalization-nowcast-hub/wiki), recent values of the seven-day hospitalization incidence are typically subject to a pronounced downward bias. The **nowcasting target** addressed in this project is the final state of the seven-day hospitalization rates, after all delayed reports have been integrated. We define this **final state as the data available 180 days after the respective Meldedatum**.
 
