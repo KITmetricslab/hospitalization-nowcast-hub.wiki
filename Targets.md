@@ -1,17 +1,11 @@
-This page contains a detailed description of the nowcast (and short-term forecast) targets covered in the platform.
+This page contains a description of the nowcast (and short-term forecast) targets covered in the platform.
+
+Robert Koch Institute is publishing seven-day hospitalization incidences via its [daily and weekly reports](https://www.rki.de/DE/Content/InfAZ/N/Neuartiges_Coronavirus/Situationsberichte/Gesamt.html), various [dashboards](https://www.rki.de/DE/Content/InfAZ/N/Neuartiges_Coronavirus/Situationsberichte/COVID-19-Trends/COVID-19-Trends.html?__blob=publicationFile#/home) and its [GitHub repository](https://github.com/robert-koch-institut). These have become a central indicator for the steering of the pandemic in Germany.
+
+The official seven-day hospitalization incidences are aggregated by the so-called *Meldedatum*
 
 All targets will refer to seven-day hospitalization incidences based on the processed RKI data, see [here](https://github.com/KITmetricslab/hospitalization-nowcast-hub/wiki/Truth-data) for details on the truth data. Participants will be asked to submit seven quantiles (0.025, 0.1, 0.25, 0.75, 0.9, 0.975) and a mean, see [here](https://github.com/KITmetricslab/hospitalization-nowcast-hub/wiki/Data-format) for details.
 
-The submission rhythm and temporal resolution of targets is not determined yet, with two main options outlined below.
-
-## Option 1: weekly submissions, weekly targets corresponding to calendar weeks
-
-- submissions must be made until a given day of the week. This could either be Monday (alignment with Forecast Hubs) or Thursday (likely date of RKI nowcast releases).
-     - advantage of Monday: directly follows Sunday, more up-to-date.
-     - advantage Thursday: some teams do not wish to provide nowcasts for the last three days; on Thursdays Sunday would already be included.
-- targets are seven-day hospitalizations on Sundays, i.e. aligned with calendar weeks as used by RKI. If we use Mondays as the submission date we define the Sunday preceding the respective Monday or Thursday as `"0 wk ahead hosp"`, the previous Sunday as `"-1 wk ahead hosp"` and so on.
-- the main targets are -3, -2, -1 and 0 week ahead nowcasts. It is also possible to include 1 and 2 wk ahead shortest-term forecasts. It is not compulsory to address all proposed targets.
-- ensemble nowcasts will be generated for the overlap in targets of the available models, which should at least be -2, -1 and 0 week ahead nowcasts.
 
 ## Option 2: submissions on any day of the week, daily targets
 
