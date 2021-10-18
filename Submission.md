@@ -1,8 +1,8 @@
 Submission follows broadly the same principles as in the [European COVID-19 Forecast Hub](https://github.com/epiforecasts/covid19-forecast-hub-europe) (and the earlier [German and Polish](https://github.com/KITmetricslab/covid19-forecast-hub-de) version). Where appropriate we link to the relevant materials, instances where the systems differ are explained in different articles of this wiki.
 
-- We have decided to accept submissions on each working day (Monday through Friday). Due to this adapted scheme, we only accept submissions with `forecast_date` (and the date in the file name) identical to the date on which the file is submitted (in CET).
+- We have decided to **accept submissions on each working day (Monday through Friday)**. Due to this adapted scheme, we only accept submissions with `forecast_date` (and the date in the file name) identical to the date on which the file is submitted (in CET).
 
-- All submissions need to be made via GitHub pull requests. These can be made using the [web interface](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Submission-via-website) or the [command line](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Submission-via-command-line).
+- Submissions need to be made via **GitHub pull request**. These can be made using the [web interface](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Submission-via-website) or the [command line](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Submission-via-command-line).
 
 - For your initial submission you will need to
      - Create a [directory for your team](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Creating-a-team-directory) in the [data-processed](https://github.com/KITmetricslab/hospitalization-nowcast-hub/tree/main/data-processed) folder.
