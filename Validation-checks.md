@@ -1,8 +1,6 @@
-**This page is currently being updated.**
+Whenever a csv file is submitted to the repository via a pull request, automatic validation checks are run to make sure it is in a correct format. If a file does not correspond to the format requirements, error messages will be printed to the log and a comment will be added automatically to the PR in question.
 
-Validation checks are automatically run on files submitted via pull requests.
-
-Currently, the following is checked:
+Currently, the following aspects are checked:
 
 * Filename format has to be `YYYY-MM-DD-team-model.csv`
 * The `forecast_date` column needs to contain the same value in each row of a given file, and has to be a date in valid format (YYYY-MM-DD).  
