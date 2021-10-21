@@ -2,7 +2,7 @@
 
 Teams are asked to provide their forecasts in a quantile-based format (even though we also accept submissions containing only point forecasts). The tabular version of the data model is a simple, long-form data format, with the following required columns: `['location', 'age_group', 'forecast_date', 'target_end_date', 'target', 'type', 'quantile', 'value', 'pathogen']`.
 
-![image](https://user-images.githubusercontent.com/25206417/136177509-07023148-d556-4d76-838a-3af6695e4c44.png)
+% ![image](https://user-images.githubusercontent.com/25206417/136177509-07023148-d556-4d76-838a-3af6695e4c44.png)
 
 You can find a template [here](https://github.com/KITmetricslab/hospitalization-nowcast-hub/blob/main/data-processed/testteam-testmodel/2021-08-02-testteam-testmodel.csv) or consider existing forecasts in the [`data-processed`](https://github.com/KITmetricslab/covid19-forecast-hub-de/tree/master/data-processed) folder. Files have to contain the following variables:
 
