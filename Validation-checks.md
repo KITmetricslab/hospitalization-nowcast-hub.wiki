@@ -4,22 +4,18 @@ Validation checks are automatically run on files submitted via pull requests.
 
 Currently, the following is checked:
 
-* Filename format
-* Forecast date within file has to be a unique date in valid format (YYYY-MM-DD).  
-  It has to match the date in the filename and correspond to the current date (timezone: Berlin).
-* All required columns have to be present and no additional columns should be present:  
- `VALID_COLUMNS = ['location', 'age_group', 'forecast_date', 'target_end_date', 'target', 
-                 'type', 'quantile', 'value', 'pathogen']`
-* The columns should not contain invalid values:  
-  `LOCATION_CODES = ['DE', 'DE-BW', 'DE-BY', 'DE-HB', 'DE-HH', 'DE-HE', 'DE-NI',
-                  'DE-NW', 'DE-RP', 'DE-SL', 'DE-SH', 'DE-BB', 'DE-MV', 
-  'DE-SN', 'DE-ST', 'DE-TH', 'DE-BE']`    
-  `VALID_QUANTILES = [0.025, 0.1, 0.25, 0.5, 0.75, 0.9, 0.975]`    
-  `VALID_TYPES = ['mean', 'quantile']`    
-  `VALID_AGE_GROUPS = ['00+', '00-04', '05-14', '15-34', '35-59', '60-79', '80+']`    
-  `VALID_TARGETS = [f'{_} day ahead inc hosp' for _ in range(-28, 15)]`    
-  `VALID_PATHOGENS = ['COVID-19']`
-* The target_end_dates should be correct as given by forecast_date and the horizon of the target.
-* Column `value` should not contain missing values or non-numeric values.
-* If quantiles are provided all 7 should be present. Only the point prediction is also accepted.
-* If type is 'mean', the column 'quantile' should be empty (`NA`).
+* Filename format has to be `YYYY-MM-DD-team-model.csv`
+* The `forecast_date` column needs to contain the same value in each row of a given file, and has to be a date in valid format (YYYY-MM-DD).  
+  It moreover has to match the date in the file name and correspond to the current date (timezone: Berlin).
+* The file needs to contain exactly the following columns (all are required, no additional columns are allowed):
+ `'location', 'age_group', 'forecast_date', 'target_end_date', 'target', 'type', 'quantile', 'value', 'pathogen'`
+* The different columns may only contain the following:  
+     * `'location'`: allowed values are `'DE', 'DE-BW', 'DE-BY', 'DE-HB', 'DE-HH', 'DE-HE', 'DE-NI', 'DE-NW', 'DE-RP', 'DE-SL', 'DE-SH', 'DE-BB', 'DE-MV', 'DE-SN', 'DE-ST', 'DE-TH', 'DE-BE'.  
+     * `'age_group'`: allowed values are `'00+', '00-04', '05-14', '15-34', '35-59', '60-79', '80+'`
+     * `'type`': allowed values are `'quantile', 'mean'`. 
+     * `'quantile'`: allowed values are `0.025, 0.1, 0.25, 0.5, 0.75, 0.9, 0.975` or `NA` if `type = 'mean'`    
+     * `'target`': a string of format `'<number> day ahead inc hosp'`, where `<number>` needs to be from -28, -27, ..., 15.
+     * `'pathogen'`: currently needs to be 'COVID-19'
+* `'target_end_date'` needs to be a date in format `'YYYY-MM--DD'`; it needs to align with the given `'forecast_date'` and the horizon named in `'target'` (e.g., if `'forecast_date' = '2021-10-10'` and `'target' = '-1 day ahead inc hosp'` then `'target_end_date'` needs to be `'2021-10-09'`).
+* Column `value` needs to contain numeric values and mus not contain missing values.
+* If type is 'mean', the column 'quantile' needs to be `NA`.
