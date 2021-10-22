@@ -1,10 +1,13 @@
 ## Role an definition of the seven-day hospitalization incidence
 
-Seven-day hospitalization incidences have replaced case incidence rates as the central indicator for the steering of the pandemic in Germany (see [here](https://www1.wdr.de/nachrichten/themen/coronavirus/inzidenz-ende-infektionschutzgesetz-100.html) for a media article from September 2021). A description of this indicator by the German Federal Ministry of Health (in German) can be found [here](https://www.bundesgesundheitsministerium.de/coronavirus/hospitalisierungsinzidenz.html). We treat these numbers on the scale of absolute numbers rather than per 100,000 population.
+Seven-day hospitalization incidences have replaced case incidence rates as the central indicator for the steering of the pandemic in Germany (see [here](https://www1.wdr.de/nachrichten/themen/coronavirus/inzidenz-ende-infektionschutzgesetz-100.html) for a media article from September 2021). Description of this indicator can be found
+
+- in [this summary](https://www.bundesgesundheitsministerium.de/coronavirus/hospitalisierungsinzidenz.html) on the website of the German Federal Ministry of Health (in German)
+- in [this FAQ] on the website of RKI (question "Wie wird die 7-Tage-Hospitalisierungsinzidenz berechnet und was ist bei der Bewertung zu berücksichtigen?")
 
 As the actual date of hospitalization is often not available, the official seven-day hospitalization incidences are reported by the so-called *Meldedatum*, which is typically the date at which a person has first been been tested positively for COVID-19. This means that the total number of hospitalizations associated with a given date in this data set only becomes known several weeks later (see [here](https://www.ndr.de/nachrichten/info/Hospitalisierungsrate-zeigt-nur-noch-die-Haelfte-der-Corona-Patienten,hospitalisierungsrate102.html) for a media article on these delays).
 
-Robert Koch Institute is publishing seven-day hospitalization incidences on a daily basis via its reports, dashboards and a GitHub repository. The latter contains snapshots of the time series of seven-day hospitalization incidences since April 2021 and serves as our data source. We use the provided 7-day-sum (column `7T_Hospitalisierung_Faelle`) stratified by location and age group.
+Robert Koch Institute is publishing seven-day hospitalization incidences on a daily basis via its reports, dashboards and a GitHub repository. The latter contains snapshots of the time series of seven-day hospitalization incidences since April 2021 and serves as our data source. Note that we use absolute numbers (seven-day sums; column `7T_Hospitalisierung_Faelle`) rather than numbers per 100,000 population. All data are available stratified by location and age group.
 
 The definition of the nowcast targets can be found in the entry [Targets](https://github.com/KITmetricslab/hospitalization-nowcast-hub/wiki/Targets).
 
