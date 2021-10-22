@@ -5,3 +5,5 @@ As detailed in [Background](https://github.com/KITmetricslab/hospitalization-now
 Specifically, forecasters are asked to provide the following
 - **nowcasts of the seven-day hospitalization incidence for the time period from 28 days before the current date until 2 days before the current date**. Forecasters are free to restrict their submissions to a subset of these dates or add nowcasts/short-term forecasts **up to 14 days into the future**. (Example: On 18 October 2021, forecasters are asked to address the period from 20 September through 16 October; they may also include days up to 1 November 2021).
 - if possible, nowcasts should be provided **on each work day from Monday through Friday**. If only weekly submissions are provided, these should be made on Thursdays.
+
+Note that strictly speaking these are not nowcasts, as the hospitalizations in question have not occurred yet (typically, nowcasting only concerns the correction of reporting delays). We nonetheless use this term to refer to the statistical correction of values associated with the current date.
