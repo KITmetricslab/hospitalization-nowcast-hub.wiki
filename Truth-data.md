@@ -6,6 +6,8 @@ As the actual date of hospitalization is often not available, the official seven
 
 Robert Koch Institute is publishing seven-day hospitalization incidences on a daily basis via its reports, dashboards and a GitHub repository. The latter contains snapshots of the time series of seven-day hospitalization incidences since April 2021 and serves as our data source. We use the provided 7-day-sum (column `7T_Hospitalisierung_Faelle`) stratified by location and age group.
 
+The definition of the nowcast targets can be found in the entry [Targets](https://github.com/KITmetricslab/hospitalization-nowcast-hub/wiki/Targets).
+
 
 ## Available files
 
