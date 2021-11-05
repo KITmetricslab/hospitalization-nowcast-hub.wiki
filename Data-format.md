@@ -4,7 +4,7 @@ Teams are asked to provide their forecasts in a quantile-based format (even thou
 
 <!--- ![image](https://user-images.githubusercontent.com/25206417/136177509-07023148-d556-4d76-838a-3af6695e4c44.png) -->
 
-You can find a template [here](https://github.com/KITmetricslab/hospitalization-nowcast-hub/blob/main/data-processed/testteam-testmodel/2021-08-02-testteam-testmodel.csv) or consider existing forecasts in the [`data-processed`](https://github.com/KITmetricslab/covid19-forecast-hub-de/tree/master/data-processed) folder. Files have to contain the following variables:
+You can use existing forecast files in the [`data-processed`](https://github.com/KITmetricslab/covid19-forecast-hub-de/tree/master/data-processed) folder as examples. Files have to contain the following variables:
 
 ### `forecast_date`
 
