@@ -5,7 +5,7 @@ Submission follows broadly the same principles as in the [European COVID-19 Fore
 - Submissions need to be made via **GitHub pull request**. These can be made using the [web interface](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Submission-via-website) or the [command line](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Submission-via-command-line).
 
 - For your **initial submission** you will need to
-     - Create a [directory for your team](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Creating-a-team-directory) in the [data-processed](https://github.com/KITmetricslab/hospitalization-nowcast-hub/tree/main/data-processed) folder.
+     - Create a [directory for your team](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Creating-a-team-directory) in the [data-processed](https://github.com/KITmetricslab/hospitalization-nowcast-hub/tree/main/data-processed) folder. For retrospective submissions you can create a folder in the [data-processed_retrospective](https://github.com/KITmetricslab/hospitalization-nowcast-hub/tree/main/data-processed_retrospective) folder. These will also be shown in the visualization app if a user activates them, but they mainly serve research purposes.
      - Add a [metadata file](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Metadata).
      - Add a [license file](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Licensing).
 
